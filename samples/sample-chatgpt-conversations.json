@@ -1,0 +1,122 @@
+[
+  {
+    "id": "cg_101",
+    "conversation_id": "cg_101",
+    "title": "Manifest V3 Service Worker Patterns",
+    "create_time": 1766400000,
+    "update_time": 1766410000,
+    "current_node": "m4",
+    "mapping": {
+      "r": {
+        "id": "r",
+        "parent": null,
+        "message": null
+      },
+      "m1": {
+        "id": "m1",
+        "parent": "r",
+        "message": {
+          "author": {
+            "role": "user"
+          },
+          "create_time": 1766400100,
+          "content": {
+            "parts": [
+              "Why does MV3 use a service worker instead of a persistent background page?"
+            ]
+          }
+        }
+      },
+      "m2": {
+        "id": "m2",
+        "parent": "m1",
+        "message": {
+          "author": {
+            "role": "assistant"
+          },
+          "create_time": 1766400200,
+          "content": {
+            "parts": [
+              "Service workers wake up only on events, cutting idle RAM usage dramatically.\n\n| Aspect | MV2 | MV3 |\n| --- | --- | --- |\n| Lifecycle | Persistent | Event-driven |"
+            ]
+          }
+        }
+      },
+      "m3": {
+        "id": "m3",
+        "parent": "m2",
+        "message": {
+          "author": {
+            "role": "user"
+          },
+          "create_time": 1766400300,
+          "content": {
+            "parts": [
+              "Show a minimal listener."
+            ]
+          }
+        }
+      },
+      "m4": {
+        "id": "m4",
+        "parent": "m3",
+        "message": {
+          "author": {
+            "role": "assistant"
+          },
+          "create_time": 1766400400,
+          "content": {
+            "parts": [
+              "```javascript\nchrome.runtime.onMessage.addListener(() => {});\n```"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "cg_102",
+    "conversation_id": "cg_102",
+    "title": "Obsidian Dataview Queries for AI Research Notes",
+    "create_time": 1766300000,
+    "update_time": 1766310000,
+    "current_node": "b2",
+    "mapping": {
+      "r": {
+        "id": "r",
+        "parent": null,
+        "message": null
+      },
+      "b1": {
+        "id": "b1",
+        "parent": "r",
+        "message": {
+          "author": {
+            "role": "user"
+          },
+          "create_time": 1766300100,
+          "content": {
+            "parts": [
+              "Write a Dataview table listing all notes tagged #ai-chat."
+            ]
+          }
+        }
+      },
+      "b2": {
+        "id": "b2",
+        "parent": "b1",
+        "message": {
+          "author": {
+            "role": "assistant"
+          },
+          "create_time": 1766300200,
+          "content": {
+            "parts": [
+              "```dataview\nTABLE source, messages\nFROM #ai-chat\n```"
+            ]
+          }
+        }
+      }
+    }
+  }
+]
